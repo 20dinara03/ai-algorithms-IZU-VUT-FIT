@@ -1,0 +1,12 @@
+BFS  (vacsina s Closed zoznamom) 4
+AlphaBeta 4    
+UCS - dzbany 3
+ExpectMiniMax (vysvetlenie / priklad) 3
+CSP - vycerpavajuci 2
+Minimax
+PSO - vycerpavajuci
+Backtracking - vycerpavajuci
+Forward checking
+Mravce - vysvetlit
+A* - vysvetlit
+A* - vyriesit

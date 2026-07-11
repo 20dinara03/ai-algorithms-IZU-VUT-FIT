@@ -1,0 +1,31 @@
+
+attributes {
+    velikost : maly stredni velky
+    srst : kratka dlouha bez
+    barva : cerny bily hnedy
+    spolecensky : ano ne
+}
+
+classes {
+    V
+    N
+    Q
+}
+
+objects {
+    1 N velky bez bily ne
+    2 Q maly kratka cerny ano
+    3 V velky dlouha hnedy ne
+    4 Q maly dlouha cerny ne
+    5 Q velky kratka bily ano
+    6 N velky dlouha cerny ne
+    7 Q velky kratka cerny ne
+    8 Q stredni dlouha bily ne
+    9 N stredni dlouha bily ano
+    10 N velky bez bily ano
+    11 Q velky bez cerny ne
+    12 Q maly kratka bily ne
+    13 N stredni dlouha cerny ne
+    14 N stredni kratka cerny ano
+    15 N velky dlouha cerny ano
+}
